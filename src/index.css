@@ -1,0 +1,21 @@
+/* index.css */
+:root {
+ --primary-color: #0B5269; /* Dark Charcoal for footer background */
+  --secondary-color: #30AECE; /* Royal Blue for hover accents */
+  --accent-color: #084781; /* Gold for special highlights if needed */
+  --text-color: #030303;     /* Charcoal */
+  --bg-color: #FFFFFF;      /* White */
+  --tertiary-color: #30AECE;  /* Cool Cyan */
+  --deep-blue: #0B5269;       /* Deep Blue */
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #111827;
+  background: #fff;
+}

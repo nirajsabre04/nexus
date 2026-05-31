@@ -1,0 +1,98 @@
+:root {
+  --primary-color: #0B5269;
+  --secondary-color: #30AECE;
+}
+
+.careers-cta {
+  background: no-repeat center center/cover;
+  position: relative;
+  padding: 80px 20px;
+  color: #fff;
+}
+
+.careers-cta .cta-overlay {
+  background: rgba(11, 82, 105, 0.5); /* dark overlay */
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 40px;
+  border-radius: 10px;
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cta-content {
+  flex: 1 1 45%;
+}
+
+.cta-content h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.cta-content p {
+  font-size: 1.2rem;
+  margin: 0;
+  color: #fff;
+}
+
+.cta-form {
+  flex: 1 1 45%;
+}
+
+.cta-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.cta-form input {
+  padding: 15px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.cta-form button {
+  background: var(--secondary-color);
+  color: #fff;
+  border: none;
+  padding: 15px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background 0.3s ease;
+}
+.cta-result {
+  display: inline-block;
+  margin-top: 15px;
+  font-size: 1rem;
+  color: #000; /* Black color */
+}
+
+.cta-form button:hover {
+  background: #2798b4; /* slightly darker hover */
+}
+
+@media (max-width: 768px) {
+  .careers-cta .cta-overlay {
+    flex-direction: column;
+    padding: 40px 20px;
+  }
+
+  .cta-content,
+  .cta-form {
+    flex: 1 1 100%;
+  }
+
+  .cta-content h2 {
+    font-size: 1.6rem;
+  }
+
+  .cta-content p {
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,12 @@
+# robots.txt for Nexus8 Tech Labs Pvt Ltd
+
+User-agent: *
+Allow: /
+
+# Block crawling of sensitive or irrelevant files/folders (optional)
+Disallow: /node_modules/
+Disallow: /src/
+Disallow: /private/
+
+# Sitemap location
+Sitemap: https://www.nexus8techlabs.com/sitemap.xml

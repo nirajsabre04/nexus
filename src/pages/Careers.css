@@ -1,0 +1,151 @@
+.careers-page {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+.careers-hero img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+}
+
+.careers-counters {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 20px 20px;
+  background: var(--accent-color);
+  color: #fff;
+  text-align: center;
+}
+
+.counter-box {
+  margin: 20px;
+}
+
+.counter-box h2 {
+  font-size: 48px;
+  color: var(--secondary-color);
+}
+
+.careers-wave {
+  width: 100%;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.careers-wave svg {
+  display: block;
+  width: 100%;
+}
+.careers-divider {
+  width: 100%;
+  height: 8px; /* Thickness */
+  background: var(--secondary-color);
+  margin: 0;
+}
+
+
+
+.careers-cta {
+  display: flex;
+  flex-wrap: wrap;
+  background-size: cover;
+  background-position: center;
+  padding: 80px 20px;
+  color: #fff;
+}
+
+.cta-content {
+  flex: 1 1 50%;
+}
+
+.cta-content h2 {
+  font-size: 32px;
+  color: var( --secondary-color);
+  margin-bottom: 20px;
+}
+
+.cta-content p {
+  font-size: 20px;
+  color: #0B5269;
+}
+
+.cta-form {
+  flex: 1 1 50%;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 30px;
+  border-radius: 8px;
+}
+
+.cta-form input {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.cta-form button {
+  background: var(--primary-color);
+  color: #fff;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.cta-form button:hover {
+  background: #30AECE;
+}
+
+@media (max-width: 768px) {
+  .careers-counters {
+    flex-direction: column;
+    padding: 40px 15px;
+  }
+
+  .counter-box {
+    margin: 15px 0;
+  }
+
+  .counter-box h2 {
+    font-size: 36px;
+  }
+
+  .careers-cta {
+    flex-direction: column;
+    padding: 50px 15px;
+  }
+
+  .cta-content, 
+  .cta-form {
+    flex: 1 1 100%;
+    margin-bottom: 30px;
+  }
+
+  .cta-content h2 {
+    font-size: 26px;
+  }
+
+  .cta-content p {
+    font-size: 18px;
+  }
+
+  .cta-form {
+    padding: 20px;
+  }
+
+  .cta-form input {
+    padding: 12px;
+  }
+
+  .cta-form button {
+    width: 100%;
+    padding: 12px 20px;
+  }
+}
+

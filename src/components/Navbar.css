@@ -1,0 +1,139 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar {
+  background: var(--bg-color);
+  height: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.nav-logo img {
+  height: 60px;
+}
+
+/* Links */
+.nav-links, .nav-links-mobile {
+  list-style: none;
+  display: flex;
+  align-items: center;
+}
+
+.nav-links li, .nav-links-mobile li {
+  position: relative;
+}
+
+.nav-links li a,
+.dropdown-toggle,
+.nav-links-mobile li a,
+.nav-links-mobile .dropdown-toggle {
+  text-decoration: none;
+  color:#111827;
+  padding: 0.5rem 1rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.nav-links li a:hover,
+.dropdown-toggle:hover {
+  color: var(--primary-color);
+}
+
+/* Dropdown */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #f5f7fa; /* Light shade for contrast */
+  min-width: 250px;
+  max-height: 300px; /* Limit height */
+  overflow-y: auto;  /* Enable vertical scroll */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  z-index: 999;
+  border-radius: 4px; /* Slightly rounded corners */
+}
+
+.dropdown-menu li a {
+  display: block;
+  padding: 0.5rem 1rem;
+  color: #111827;
+  transition: background 0.2s ease;
+}
+
+.dropdown-menu li a:hover {
+  background: var(--primary-color);
+  color: #fff;
+}
+
+/* Show dropdown when active (mobile click) */
+.dropdown-menu.show {
+  display: block;
+}
+
+
+/* Desktop: show dropdown on hover */
+@media (min-width: 769px) {
+ .dropdown:hover .dropdown-menu {
+    display: block;
+  }
+}
+
+/* Optional: custom scrollbar styling for dropdown */
+.dropdown-menu::-webkit-scrollbar {
+  width: 6px;
+}
+
+.dropdown-menu::-webkit-scrollbar-thumb {
+  background: var(--primary-color);
+  border-radius: 10px;
+}
+
+.dropdown-menu::-webkit-scrollbar-track {
+  background: #ddd;
+}
+
+/* Hamburger icon */
+.mobile-menu-icon {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: var(--primary-color);
+}
+
+/* Mobile styles */
+@media (max-width: 768px) {
+  .mobile-menu-icon {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .nav-links.nav-links-mobile {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 100%;
+    background: var(--bg-color);
+  }
+
+  .dropdown-menu {
+    position: static;
+    box-shadow: none;
+  }
+}

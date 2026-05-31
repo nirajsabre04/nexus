@@ -1,0 +1,83 @@
+:root {
+  --primary-color: #0B5269;
+  --secondary-color: #30AECE;
+}
+
+.sap-feature-grid {
+  padding: 60px 20px;
+  background: #f0f8fb;
+}
+
+.sap-feature-grid-heading {
+  text-align: center;
+  font-size: 2.2rem;
+  color: var(--primary-color);
+  max-width: 900px;
+  margin: 0 auto 50px;
+}
+
+.sap-feature-grid-wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.sap-feature-grid-item {
+  background: #fff;
+  padding: 30px 20px;
+  border-radius: 10px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-top: 4px solid var(--secondary-color);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.sap-feature-grid-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.sap-feature-icon {
+  color: var(--secondary-color);
+  margin-bottom: 15px;
+}
+
+.sap-feature-grid-item h3 {
+  color: var(--primary-color);
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+
+.sap-feature-grid-item p {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .sap-feature-grid-heading {
+    font-size: 1.3rem;
+  }
+
+  .sap-feature-grid-item h3 {
+    font-size: 1.1rem;
+  }
+
+  .sap-feature-grid-item p {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .sap-feature-grid {
+    padding: 40px 15px;
+  }
+
+  .sap-feature-grid-heading {
+    font-size: 1.3rem;
+  }
+
+  .sap-feature-grid-item {
+    padding: 25px 15px;
+  }
+}

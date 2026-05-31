@@ -1,0 +1,148 @@
+.company-page {
+  font-family: Arial, sans-serif;
+}
+
+.company-hero {
+  height: 50vh;
+  background: no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.company-hero h1 {
+  font-size: 3rem;
+  color: #fff;
+  background: rgba(46, 115, 161, 0.8);
+  padding: 20px 40px;
+  border-radius: 8px;
+}
+
+.company-about {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.company-about h2 {
+  color: #0B5269;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.company-about p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+  color: #333;
+}
+
+.company-vision-mission {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  justify-content: center;
+  background: #f9f9f9;
+  padding: 60px 20px;
+}
+
+.company-vision-mission .vision,
+.company-vision-mission .mission {
+  flex: 1 1 400px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.company-vision-mission .icon {
+  font-size: 2.5rem;
+  color: #0B5269;
+  margin-bottom: 15px;
+}
+
+.company-vision-mission h3 {
+  color: #0B5269;
+  margin-bottom: 15px;
+}
+
+.company-vision-mission p {
+  color: #333;
+  line-height: 1.5;
+}
+
+.company-industries {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.company-industries h2 {
+  color: #0B5269;
+  margin-bottom: 40px;
+}
+
+.industries-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.industry-card {
+  flex: 1 1 200px;
+  max-width: 250px;
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.industry-card svg {
+  font-size: 2rem;
+  color: #30AECE;
+  margin-bottom: 10px;
+}
+
+.company-why {
+  padding: 60px 20px;
+  background: #0B5269;
+  color: #fff;
+  text-align: center;
+}
+
+.company-why h2 {
+  margin-bottom: 10px;
+}
+
+.company-why p {
+  margin-bottom: 40px;
+}
+
+.why-points {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.point {
+  flex: 1 1 250px;
+  background: #30AECE;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.point h4 {
+  margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+  .company-vision-mission {
+    flex-direction: column;
+  }
+
+  .why-points {
+    flex-direction: column;
+    align-items: center;
+  }
+}

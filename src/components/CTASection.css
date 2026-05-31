@@ -1,0 +1,56 @@
+.cta-section {
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  padding: 100px 20px;
+  text-align: center;
+  color: #fff;
+}
+
+.cta-overlay {
+  background: rgba(0, 0, 0, 0.6);
+  display: inline-block;
+  padding: 40px 30px;
+  border-radius: 8px;
+}
+
+.cta-overlay h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.cta-btn {
+  display: inline-block;
+  background: #117394;
+  color: #fff;
+  text-decoration: none;
+  padding: 15px 30px;
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+
+.cta-btn:hover {
+  background: #158fad;
+}
+
+@media (max-width: 768px) {
+  .cta-section {
+    padding: 60px 15px;
+  }
+
+  .cta-overlay {
+    padding: 30px 20px;
+  }
+
+  .cta-overlay h2 {
+    font-size: 22px;
+    line-height: 1.4;
+  }
+
+  .cta-btn {
+    padding: 12px 20px;
+    font-size: 16px;
+    width: 100%;
+    max-width: 250px;
+  }
+}

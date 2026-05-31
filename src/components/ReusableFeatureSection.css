@@ -1,0 +1,125 @@
+.sap-feature-section {
+  padding: 50px 20px;
+  background: #f9f9f9;
+}
+
+.sap-feature-section-heading {
+  text-align: center;
+  font-size: 2.5rem;
+  color: var(--primary-color);
+  margin-bottom: 50px;
+}
+
+.sap-feature-boxes {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.sap-feature-box {
+  display: flex;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.sap-feature-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.sap-feature-image {
+  flex: 1 1 50%;
+}
+
+.sap-feature-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.sap-feature-content {
+  flex: 1 1 50%;
+  padding: 30px;
+  background: var(--primary-color);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.sap-feature-content h3 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  color: var(--secondary-color);
+}
+
+.sap-feature-content p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+@media (max-width: 1024px) {
+  .sap-feature-section-heading {
+    font-size: 2rem;
+  }
+
+  .sap-feature-content h3 {
+    font-size: 1.5rem;
+  }
+
+  .sap-feature-content p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .sap-feature-box {
+    flex-direction: column;
+  }
+
+  .sap-feature-image,
+  .sap-feature-content {
+    flex: 1 1 100%;
+  }
+
+  .sap-feature-content {
+    padding: 20px;
+  }
+
+  .sap-feature-section-heading {
+    font-size: 1.8rem;
+  }
+
+  .sap-feature-content h3 {
+    font-size: 1.4rem;
+  }
+
+  .sap-feature-content p {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .sap-feature-section {
+    padding: 30px 15px;
+  }
+
+  .sap-feature-section-heading {
+    font-size: 1.6rem;
+    margin-bottom: 30px;
+  }
+
+  .sap-feature-content {
+    padding: 15px;
+  }
+
+  .sap-feature-content h3 {
+    font-size: 1.3rem;
+  }
+
+  .sap-feature-content p {
+    font-size: 0.9rem;
+  }
+}

@@ -1,0 +1,94 @@
+:root {
+  --primary-color: #0B5269;
+  --secondary-color: #30AECE;
+}
+
+.sap-text-image-section {
+  background: #f0f8fb;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.sap-text-image-wrapper {
+  max-width: 1200px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.sap-text-image-content {
+  flex: 1 1 60%;
+}
+
+.sap-text-image-content h2 {
+  font-size: 2.5rem;
+  color: var(--primary-color);
+  margin-bottom: 20px;
+}
+
+.sap-text-image-content p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #333;
+}
+
+.sap-text-image-image {
+  flex: 1 1 30%;
+  max-width: 250px;
+}
+
+.sap-text-image-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+/* Tablet and small desktop adjustments */
+@media (max-width: 1024px) {
+  .sap-text-image-content h2 {
+    font-size: 2.2rem;
+  }
+
+  .sap-text-image-content p {
+    font-size: 1.05rem;
+  }
+
+  .sap-text-image-image {
+    max-width: 220px;
+  }
+}
+/* Tablet and below — hide image */
+@media (max-width: 768px) {
+  .sap-text-image-wrapper {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .sap-text-image-content {
+    flex: 1 1 100%;
+  }
+
+  .sap-text-image-content h2 {
+    font-size: 1.8rem;
+  }
+
+  .sap-text-image-content p {
+    font-size: 1rem;
+  }
+
+  .sap-text-image-image {
+    display: none;
+  }
+}
+
+/* Extra small screens (optional tweaks) */
+@media (max-width: 480px) {
+  .sap-text-image-content h2 {
+    font-size: 1.5rem;
+  }
+
+  .sap-text-image-content p {
+    font-size: 0.95rem;
+  }
+}

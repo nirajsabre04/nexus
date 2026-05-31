@@ -1,0 +1,124 @@
+:root {
+  --cyan: #30AECE;
+  --deep-blue: #0B5269;
+}
+
+.infonix-industries-section {
+  position: relative;
+  overflow: hidden;
+  padding: 100px 20px;
+  background: #f9f9f9; /* Light white shade background */
+}
+
+
+
+
+.infonix-industries-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+  color: #020202;
+}
+
+.infonix-industries-content h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.infonix-industries-content p {
+  font-size: 18px;
+  margin-bottom: 50px;
+}
+
+.infonix-industries-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+}
+
+.infonix-industry-card {
+  display: flex;
+  flex-direction: column;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s;
+}
+
+.infonix-industry-card:hover {
+  transform: translateY(-10px);
+}
+
+.infonix-industry-image {
+  position: relative;
+}
+
+.infonix-industry-image img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.infonix-industry-icon {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 50%;
+  padding: 12px;
+  font-size: 28px;
+  transition: background 0.3s;
+}
+
+.infonix-industry-card:hover .infonix-industry-icon {
+  background: var(--cyan);
+  color: #fff;
+}
+
+.infonix-industry-info {
+  padding: 20px;
+  text-align: left;
+}
+
+.infonix-industry-info h3 {
+  color: var(--deep-blue);
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.infonix-industry-info p {
+  font-size: 16px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.infonix-know-more-btn {
+  display: inline-block;
+  background: transparent;
+  border: 2px solid var(--cyan);
+  color: var(--cyan);
+  padding: 8px 16px;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+.infonix-industry-card:hover .infonix-know-more-btn {
+  background: var(--cyan);
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .infonix-industries-content h2 {
+    font-size: 28px;
+  }
+
+  .infonix-industries-content p {
+    font-size: 16px;
+  }
+
+  .infonix-industry-info h3 {
+    font-size: 20px;
+  }
+}
